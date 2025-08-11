@@ -1,0 +1,30 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Gradients */
+.gradient-bg {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+.gradient-bg-login {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+/* Card Styling */
+.custom-card {
+    border-radius: 12px;
+    background: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.custom-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Buttons */
+button {
+    transition: 0.3s ease;
+}
+button:hover {
+    transform: scale(1.03);
+}
